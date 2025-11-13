@@ -1,5 +1,6 @@
 package br.com.depaula.saude.api.model;
 
+import br.com.depaula.saude.api.utils.Qualidade;
 import jakarta.persistence.*;
 
 import java.time.LocalDate;

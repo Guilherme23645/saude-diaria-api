@@ -15,8 +15,8 @@ public class Exercicio {
     private String nome;
     private Integer series;
     private Integer repeticoes;
-    private Float carga;
-    private Integer tempo;
+    private Double carga;
+    private Double tempo;
 
     public Long getId() {
         return id;
@@ -58,19 +58,19 @@ public class Exercicio {
         this.repeticoes = repeticoes;
     }
 
-    public Float getCarga() {
+    public Double getCarga() {
         return carga;
     }
 
-    public void setCarga(Float carga) {
+    public void setCarga(Double carga) {
         this.carga = carga;
     }
 
-    public Integer getTempo() {
+    public Double getTempo() {
         return tempo;
     }
 
-    public void setTempo(Integer tempo) {
+    public void setTempo(Double tempo) {
         this.tempo = tempo;
     }
 }

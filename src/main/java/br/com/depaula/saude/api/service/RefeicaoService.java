@@ -38,6 +38,8 @@ public class RefeicaoService {
             storedRefeicao.get().setNome(refeicao.getNome());
             storedRefeicao.get().setTipo(refeicao.getTipo());
             storedRefeicao.get().setQuantidade(refeicao.getQuantidade());
+            storedRefeicao.get().setData(refeicao.getData());
+            refeicaoRepository.save(storedRefeicao.get());
         }
     }
 

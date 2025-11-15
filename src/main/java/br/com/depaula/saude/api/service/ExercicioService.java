@@ -40,6 +40,7 @@ public class ExercicioService {
             storedExercicio.get().setSeries(exercicio.getSeries());
             storedExercicio.get().setRepeticoes(exercicio.getRepeticoes());
             storedExercicio.get().setTempo(exercicio.getTempo());
+            storedExercicio.get().setData(exercicio.getData());
             exercicioRepository.save(storedExercicio.get());
         }
     }

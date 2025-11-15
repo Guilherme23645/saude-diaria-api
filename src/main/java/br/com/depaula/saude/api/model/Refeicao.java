@@ -13,7 +13,7 @@ public class Refeicao {
     private Long id;
     private String nome;
     private String tipo;
-    private Integer quantidade;
+    private Double quantidade;
     private LocalDate data;
 
     public Long getId() {
@@ -40,11 +40,11 @@ public class Refeicao {
         this.tipo = tipo;
     }
 
-    public Integer getQuantidade() {
+    public Double getQuantidade() {
         return quantidade;
     }
 
-    public void setQuantidade(Integer quantidade) {
+    public void setQuantidade(Double quantidade) {
         this.quantidade = quantidade;
     }
 
